@@ -1,6 +1,6 @@
 cask "itsypin" do
-  version "2.1.0"
-  sha256 "75bad5ed43ca7c46fb9490590c846b0550ef2b8b26287ff495124b828095884f"
+  version "2.1.1"
+  sha256 "dd50875c8a064525c32db84b7a8e358cc22065f6a6c7d692eff34c31f7b84ff4"
 
   url "https://github.com/nickustinov/itsypin-macos/releases/download/v#{version}/Itsypin-#{version}.dmg"
   name "Itsypin"
